@@ -1,0 +1,103 @@
+
+
+/* ------------------------------------------------- */
+/* General styles                                    */
+/* ------------------------------------------------- */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0.5rem;
+    padding: 0.5rem;
+    font-family: 'Lato', sans-serif;
+    font-weight: 300;
+    color: #747704;
+}
+
+/* ------------------------------------------------- */
+/* Main container                                    */
+/* ------------------------------------------------- */
+
+.main-container {
+    max-width: 800px;
+}
+
+/* ------------------------------------------------- */
+/* Header                                            */
+/* ------------------------------------------------- */
+
+.logo img {
+    width: 100%;
+}
+
+.title {
+    text-align: right;
+    color: #bcbbbb;
+}
+
+.title h1 {
+    font-size: 2rem;
+    font-weight: 300;
+    margin: 0;
+}
+
+.title h3 {
+    font-size: 0.75rem;
+    font-weight: 300;
+    margin: 0;
+}
+
+/* ------------------------------------------------- */
+/* Separator                                        */
+/* ------------------------------------------------- */
+
+hr {
+    border: 0;
+    border-top: 2px solid #bcbbbb;
+}
+
+/* ------------------------------------------------- */
+/* Main image                                        */
+/* ------------------------------------------------- */
+
+.image img {
+    width: 100%;
+}
+
+/* ------------------------------------------------- */
+/* Featured Work                                     */
+/* ------------------------------------------------- */
+
+.row h2 {
+    color: #bcbbbb;
+    font-size: 1.2rem;
+    font-weight: 400;
+}
+
+/* ------------------------------------------------- */
+/* Featured Work items                               */
+/* ------------------------------------------------- */
+
+.items-container {
+    text-align: center;
+}
+
+.item img {
+    width: 100%;
+}
+
+.item h3 {
+    color: #747704;
+    font-size: 1rem;
+    font-weight: 400;
+    margin: 0;
+}
+
+.item a {
+    color:  #747704;
+    font-size: 0.65rem;
+    text-decoration: none;
+}
