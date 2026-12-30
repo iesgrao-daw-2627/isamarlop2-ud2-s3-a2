@@ -1,4 +1,4 @@
-# isamarlop2-ud2-s3-a2
+
 
 # 🎨 A2. Proyecto 2b - CSS Framework
 
@@ -41,3 +41,4 @@ Estudiante de Desarrollo de Aplicaciones Web (DAW).
 
 📚 **Actividad:** UD2 - S3 - A2  
 🎓 **Ciclo:** Desarrollo de Aplicaciones Web
+
